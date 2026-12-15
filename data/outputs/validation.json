@@ -2,12 +2,12 @@
   "ok": true,
   "issues": [],
   "stats": {
-    "last_date": "2026-12-11",
-    "global_max_date": "2026-12-11",
+    "last_date": "2026-12-15",
+    "global_max_date": "2026-12-15",
     "n_tickers": 674,
     "n_missing": 0,
     "missing_sample": [],
     "nan_frac_close": 0.0,
-    "stale_business_days": 1
+    "stale_business_days": 0
   }
 }
