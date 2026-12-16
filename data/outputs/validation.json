@@ -8,6 +8,6 @@
     "n_missing": 0,
     "missing_sample": [],
     "nan_frac_close": 0.0,
-    "stale_business_days": 0
+    "stale_business_days": 1
   }
 }
