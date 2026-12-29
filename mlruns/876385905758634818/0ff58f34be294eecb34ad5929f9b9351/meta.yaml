@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/romannguyen/Documents/Projects/beat-snp500/mlruns/876385905758634818/0ff58f34be294eecb34ad5929f9b9351/artifacts
+end_time: 1798518052275
+entry_point_name: ''
+experiment_id: '876385905758634818'
+lifecycle_stage: active
+run_id: 0ff58f34be294eecb34ad5929f9b9351
+run_name: daily-2026-12-29
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798518052270
+status: 3
+tags: []
+user_id: runner
