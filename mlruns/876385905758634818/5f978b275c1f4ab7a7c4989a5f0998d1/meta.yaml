@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/romannguyen/Documents/Projects/beat-snp500/mlruns/876385905758634818/5f978b275c1f4ab7a7c4989a5f0998d1/artifacts
+end_time: 1798772534517
+entry_point_name: ''
+experiment_id: '876385905758634818'
+lifecycle_stage: active
+run_id: 5f978b275c1f4ab7a7c4989a5f0998d1
+run_name: rebalance-202608
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798772534510
+status: 3
+tags: []
+user_id: runner
